@@ -1,0 +1,5 @@
+# Dependências para rodar os testes locais (tests/) fora do Databricks.
+# Dentro do Databricks, pyspark e delta-spark já vêm no runtime do cluster.
+pyspark==3.5.1
+delta-spark==3.2.0
+pytest==8.3.2

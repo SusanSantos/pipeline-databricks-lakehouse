@@ -1,0 +1,46 @@
+resources:
+  jobs:
+    pipeline_vendas_lakehouse:
+      name: "pipeline_vendas_lakehouse_${bundle.target}"
+
+      schedule:
+        quartz_cron_expression: "0 0 6 * * ?"
+        timezone_id: "America/Sao_Paulo"
+        pause_status: "PAUSED" # remova/ajuste para "UNPAUSED" quando quiser agendar de verdade
+
+      job_clusters:
+        - job_cluster_key: cluster_padrao
+          new_cluster:
+            spark_version: "15.4.x-scala2.12"
+            node_type_id: "Standard_DS3_v2"
+            num_workers: 1
+            data_security_mode: SINGLE_USER
+
+      tasks:
+        - task_key: bronze
+          job_cluster_key: cluster_padrao
+          notebook_task:
+            notebook_path: "../src/notebooks/01_bronze_autoloader.py"
+            base_parameters:
+              catalog: "${var.catalog}"
+              landing_path: "${var.landing_path}"
+              checkpoint_path: "${var.checkpoint_path}"
+
+        - task_key: silver
+          depends_on:
+            - task_key: bronze
+          job_cluster_key: cluster_padrao
+          notebook_task:
+            notebook_path: "../src/notebooks/02_silver_merge.py"
+            base_parameters:
+              catalog: "${var.catalog}"
+              checkpoint_path: "${var.checkpoint_path}"
+
+        - task_key: gold
+          depends_on:
+            - task_key: silver
+          job_cluster_key: cluster_padrao
+          notebook_task:
+            notebook_path: "../src/notebooks/03_gold_agg.py"
+            base_parameters:
+              catalog: "${var.catalog}"

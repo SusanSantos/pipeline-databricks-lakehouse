@@ -1,0 +1,17 @@
+{"pedido_id": 37, "data_pedido": "2026-08-31", "cliente_id": 5, "cliente_uf": "MG", "produto_id": 101, "categoria": "Eletrônicos", "quantidade": 3, "valor_unitario": 1975.51}
+{"pedido_id": 38, "data_pedido": "2026-08-31", "cliente_id": 1, "cliente_uf": "SC", "produto_id": 102, "categoria": "Móveis", "quantidade": 4, "valor_unitario": 500.82}
+{"pedido_id": 39, "data_pedido": "2026-08-31", "cliente_id": 3, "cliente_uf": "PR", "produto_id": 103, "categoria": "Decoração", "quantidade": 3, "valor_unitario": 1533.01}
+{"pedido_id": 40, "data_pedido": "2026-08-31", "cliente_id": 1, "cliente_uf": "SC", "produto_id": 104, "categoria": "Acessórios", "quantidade": 4, "valor_unitario": 1552.8}
+{"pedido_id": 41, "data_pedido": "2026-08-31", "cliente_id": 3, "cliente_uf": "PR", "produto_id": 101, "categoria": "Eletrônicos", "quantidade": 2, "valor_unitario": 353.84}
+{"pedido_id": 42, "data_pedido": "2026-08-31", "cliente_id": 3, "cliente_uf": "PR", "produto_id": 103, "categoria": "Decoração", "quantidade": 4, "valor_unitario": 2657.45}
+{"pedido_id": 43, "data_pedido": "2026-08-31", "cliente_id": 2, "cliente_uf": "SP", "produto_id": 101, "categoria": "Eletrônicos", "quantidade": 2, "valor_unitario": 3044.62}
+{"pedido_id": 44, "data_pedido": "2026-08-31", "cliente_id": 5, "cliente_uf": "MG", "produto_id": 103, "categoria": "Decoração", "quantidade": 2, "valor_unitario": 2217.48}
+{"pedido_id": 45, "data_pedido": "2026-08-31", "cliente_id": 1, "cliente_uf": "SC", "produto_id": 103, "categoria": "Decoração", "quantidade": 1, "valor_unitario": 2236.91}
+{"pedido_id": 46, "data_pedido": "2026-08-31", "cliente_id": 3, "cliente_uf": "PR", "produto_id": 103, "categoria": "Decoração", "quantidade": 2, "valor_unitario": 1157.49}
+{"pedido_id": 47, "data_pedido": "2026-08-31", "cliente_id": 2, "cliente_uf": "SP", "produto_id": 103, "categoria": "Decoração", "quantidade": 2, "valor_unitario": 1973.89}
+{"pedido_id": 48, "data_pedido": "2026-08-31", "cliente_id": 2, "cliente_uf": "SP", "produto_id": 102, "categoria": "Móveis", "quantidade": 4, "valor_unitario": 2375.37}
+{"pedido_id": 49, "data_pedido": "2026-08-31", "cliente_id": 2, "cliente_uf": "SP", "produto_id": 102, "categoria": "Móveis", "quantidade": 4, "valor_unitario": 1157.07}
+{"pedido_id": 50, "data_pedido": "2026-08-31", "cliente_id": 1, "cliente_uf": "SC", "produto_id": 101, "categoria": "Eletrônicos", "quantidade": 3, "valor_unitario": 1526.95}
+{"pedido_id": 51, "data_pedido": "2026-08-31", "cliente_id": 2, "cliente_uf": "SP", "produto_id": 103, "categoria": "Decoração", "quantidade": 4, "valor_unitario": 2593.13}
+{"pedido_id": 52, "data_pedido": "2026-08-31", "cliente_id": 3, "cliente_uf": "PR", "produto_id": 103, "categoria": "Decoração", "quantidade": 1, "valor_unitario": 728.79}
+{"pedido_id": 53, "data_pedido": "2026-08-31", "cliente_id": 2, "cliente_uf": "SP", "produto_id": 104, "categoria": "Acessórios", "quantidade": 2, "valor_unitario": 1100.56}

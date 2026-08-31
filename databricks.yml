@@ -1,0 +1,29 @@
+bundle:
+  name: pipeline-databricks-lakehouse
+
+include:
+  - resources/*.yml
+
+variables:
+  catalog:
+    description: "Catálogo do Unity Catalog. Deixe vazio para usar hive_metastore."
+    default: ""
+  landing_path:
+    description: "Caminho da landing zone (Volume ou DBFS) onde os arquivos chegam."
+    default: "/Volumes/main/landing/vendas"
+  checkpoint_path:
+    description: "Caminho para os checkpoints do Structured Streaming."
+    default: "/Volumes/main/checkpoints/vendas"
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://SEU-WORKSPACE.cloud.databricks.com
+  prod:
+    mode: production
+    workspace:
+      host: https://SEU-WORKSPACE.cloud.databricks.com
+    variables:
+      catalog: "producao"
